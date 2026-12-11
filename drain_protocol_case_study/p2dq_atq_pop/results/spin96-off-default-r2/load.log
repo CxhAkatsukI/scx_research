@@ -1,0 +1,3 @@
+spinload: parent=20226 workers=96 seconds=60
+spinload: created=96
+spinload: reaped=96 failed=0 interrupted=1

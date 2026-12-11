@@ -1,0 +1,8 @@
+stress-ng: info:  [19453] setting to a 1 min run per stressor
+stress-ng: info:  [19453] dispatching hogs: 96 cpu
+stress-ng: info:  [19453] stopping 96 stressors
+stress-ng: info:  [19453] skipped: 0
+stress-ng: info:  [19453] passed: 96: cpu (96)
+stress-ng: info:  [19453] failed: 0
+stress-ng: info:  [19453] metrics untrustworthy: 0
+stress-ng: info:  [19453] successful run completed in 1 min 1.22 sec

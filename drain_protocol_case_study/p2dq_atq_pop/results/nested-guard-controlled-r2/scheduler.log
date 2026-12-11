@@ -1,0 +1,32 @@
+[2m2026-11-11T04:13:24.635733Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/main.rs[0m[2m:[0m[2m147:[0m Running scx_p2dq (build ID: 1.1.4 x86_64-unknown-linux-gnu)
+[2m2026-11-11T04:13:25.625338Z[0m [32m INFO[0m ThreadId(03) [2mscx_utils::misc[0m[2m:[0m [2m/home/cxh/Documents/scx_research-layered-vm/drain_protocol_case_study/p2dq_atq_pop/build/scx-guard/rust/scx_utils/src/misc.rs[0m[2m:[0m[2m53:[0m Stats server not available, retrying...
+[2m2026-11-11T04:13:26.072838Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::compat[0m[2m:[0m [2mrust/scx_utils/src/compat.rs[0m[2m:[0m[2m572:[0m kernel features: arena_fetch_bitops=no prog_stream_fds=no
+[2m2026-11-11T04:13:26.365384Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/main.rs[0m[2m:[0m[2m179:[0m DSQ[0] slice_ns 500000
+[2m2026-11-11T04:13:26.369976Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/main.rs[0m[2m:[0m[2m179:[0m DSQ[1] slice_ns 2500000
+[2m2026-11-11T04:13:26.372371Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/main.rs[0m[2m:[0m[2m179:[0m DSQ[2] slice_ns 5000000
+[2m2026-11-11T04:13:28.802313Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member cgroup_set_idle not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-11T04:13:28.805404Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_attach not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-11T04:13:28.809571Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_detach not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-11T04:13:28.814460Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_caps_updated not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-11T04:13:28.817041Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_ecaps_updated not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-11T04:13:28.821178Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_cid_sched_updated not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-11T04:13:28.825239Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_child_ecaps_updated not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-11T04:13:28.830847Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member init_cids not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-11T04:13:28.835102Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member cid_shard_size not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-11T04:13:28.840112Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member rescue_bandwidth_ppt not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-11T04:13:28.844017Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member rescue_quantum_us not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-11T04:13:28.847678Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_cgroup_id not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-11T04:13:33.482416Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq::energy[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/energy.rs[0m[2m:[0m[2m50:[0m Kernel energy model not available, using frequency-based estimates
+[2m2026-11-11T04:13:33.878285Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/main.rs[0m[2m:[0m[2m339:[0m P2DQ scheduler started! Run `scx_p2dq --monitor` for metrics.

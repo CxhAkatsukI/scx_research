@@ -1,0 +1,3 @@
+warning: /home/cxh/Documents/scx_research-layered-vm/drain_protocol_case_study/p2dq_atq_pop/build/scx-guard/rust/scx_rustland_core/Cargo.toml: unused manifest key: lib.include
+   Compiling scx_p2dq v1.1.4 (/home/cxh/Documents/scx_research-layered-vm/drain_protocol_case_study/p2dq_atq_pop/build/scx-guard/scheds/rust/scx_p2dq)
+    Finished `release` profile [optimized] target(s) in 1m 00s

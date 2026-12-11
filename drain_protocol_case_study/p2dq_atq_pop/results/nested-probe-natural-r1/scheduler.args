@@ -1,0 +1,17 @@
+--atq-enabled
+true
+--enable-pelt
+false
+--hw-auto-optimize
+false
+--wakeup-llc-migrations
+--dispatch-lb-busy
+99
+--saturated-percent
+100
+--min-llc-runs-pick2
+0
+--lb-slack-factor
+0
+--stats
+1

@@ -1,0 +1,1 @@
+{"start":"2026-11-08T20:13:51-08:00","kernel":"6.18.8-1-cachyos","run_secs":60,"workers":96,"atq_enabled":false,"hw_auto_optimize":false,"wakeup_llc_migrations":true,"dispatch_lb_busy":99,"saturated_percent":100,"min_llc_runs_pick2":0,"lb_slack_factor":0}

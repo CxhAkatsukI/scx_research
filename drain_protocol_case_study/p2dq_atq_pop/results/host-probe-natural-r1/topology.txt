@@ -1,0 +1,20 @@
+start=2026-11-10T19:47:38-08:00
+Linux cachyos-x8664 6.18.8-1-cachyos #1 SMP PREEMPT_DYNAMIC Wed, 04 Feb 2026 08:16:34 +0000 x86_64 GNU/Linux
+online=0-7 possible=0-7 present=0-7
+CPU CORE SOCKET NODE L1d:L1i:L2:L3 ONLINE
+  0    0      0    0 0:0:0:0          yes
+  1    1      0    0 1:1:1:1          yes
+  2    2      0    0 2:2:2:2          yes
+  3    3      0    0 3:3:3:3          yes
+  4    4      0    0 4:4:4:4          yes
+  5    5      0    0 5:5:5:5          yes
+  6    6      0    0 6:6:6:6          yes
+  7    7      0    0 7:7:7:7          yes
+/sys/devices/system/cpu/cpu0 package=0 core=0 llc=0
+/sys/devices/system/cpu/cpu1 package=0 core=1 llc=1
+/sys/devices/system/cpu/cpu2 package=0 core=2 llc=2
+/sys/devices/system/cpu/cpu3 package=0 core=3 llc=3
+/sys/devices/system/cpu/cpu4 package=0 core=4 llc=4
+/sys/devices/system/cpu/cpu5 package=0 core=5 llc=5
+/sys/devices/system/cpu/cpu6 package=0 core=6 llc=6
+/sys/devices/system/cpu/cpu7 package=0 core=7 llc=7

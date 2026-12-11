@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/sched-ext/scx.git",
+  "baseline": "9344d26331bbdfbeec0e44d3cc444aed54b6a1a0",
+  "consumer": "scheds/rust/scx_p2dq/src/bpf/main.bpf.c:2664-2741; ATQ check-pop-use at 2711-2717",
+  "atq": "lib/atq.bpf.c:177-209",
+  "verus": "5 verified, 0 errors",
+  "direct_evidence": "results/nested-probe-controlled-r1/trace.log: ATQ_NULL_AFTER_NONEMPTY cpu=1 llc=0 at 417.943349",
+  "timing_injection": "10000 bounded iterations between check and pop",
+  "capacity_harness": "64 entries for the two-CPU nested guest",
+  "latest_source_audit": {
+    "date": "2026-12-11",
+    "main": "752d510a27ce7e9339c5f3bcbf0b6635ece62055",
+    "consumer": "scheds/rust/scx_p2dq/src/bpf/main.bpf.c:2733-2739",
+    "result": "unchecked ATQ check-pop-use remains present; ATQ remains disabled by default",
+    "runtime_tested": false
+  },
+  "status": "source defect and Verus witness confirmed; controlled real-BPF NULL-pop observed on the baseline; natural reproduction, guard A/B, and runtime consequence unverified"
+}

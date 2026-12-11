@@ -1,0 +1,14 @@
+diff --git a/scheds/rust/scx_p2dq/src/bpf/main.bpf.c b/scheds/rust/scx_p2dq/src/bpf/main.bpf.c
+--- a/scheds/rust/scx_p2dq/src/bpf/main.bpf.c
++++ b/scheds/rust/scx_p2dq/src/bpf/main.bpf.c
+@@ -2711,3 +2711,10 @@ static bool consume_llc(struct llc_ctx *llcx)
+ 	} else if (p2dq_config.atq_enabled &&
+ 	    scx_atq_nr_queued(llcx->mig_atq) > 0) {
++		/*
++		 * Controlled reachability experiment only: widen the unlocked
++		 * observe-to-acquire window without changing ATQ ownership.
++		 */
++#pragma clang loop unroll(disable)
++		for (int delay = 0; delay < 10000; delay++)
++			barrier();
+ 		taskc = (task_ctx *)scx_atq_pop(llcx->mig_atq, false);

@@ -1,0 +1,8 @@
+start=2026-11-10T20:04:33-08:00
+Linux virtme-ng 6.18.8-1-cachyos #1 SMP PREEMPT_DYNAMIC Wed, 04 Feb 2026 08:16:34 +0000 x86_64 GNU/Linux
+online=0-1 possible=0-1 present=0-1
+CPU CORE SOCKET NODE L1d:L1i:L2:L3 ONLINE
+  0    0      0    0 0:0:0:0          yes
+  1    1      1    0 1:1:1:1          yes
+/sys/devices/system/cpu/cpu0 package=0 core=0 llc=0
+/sys/devices/system/cpu/cpu1 package=1 core=0 llc=1

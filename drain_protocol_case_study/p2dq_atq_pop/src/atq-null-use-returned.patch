@@ -1,0 +1,9 @@
+diff --git a/scheds/rust/scx_p2dq/src/bpf/main.bpf.c b/scheds/rust/scx_p2dq/src/bpf/main.bpf.c
+--- a/scheds/rust/scx_p2dq/src/bpf/main.bpf.c
++++ b/scheds/rust/scx_p2dq/src/bpf/main.bpf.c
+@@ -2724,3 +2724,6 @@ static bool consume_llc(struct llc_ctx *llcx)
+ 		p = bpf_task_from_pid((s32)taskc->pid);
++		if (unlikely(!taskc))
++			bpf_printk("ATQ_NULL_USE_RETURNED cpu=%d llc=%u p_nonnull=%d",
++				   cpu, llcx->id, p != NULL);
+ 		if (!p) {

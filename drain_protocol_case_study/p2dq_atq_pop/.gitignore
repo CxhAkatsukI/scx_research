@@ -1,0 +1,5 @@
+/.vm-run/
+__pycache__/
+/build/*
+!/build/*.log
+!/build/*.sha256

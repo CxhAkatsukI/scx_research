@@ -1,0 +1,42 @@
+stress-ng: info:  [18694] setting to a 1 min run per stressor
+stress-ng: info:  [18694] dispatching hogs: 96 cpu
+stress-ng: info:  [18694] stopping 96 stressors
+stress-ng: warn:  [18821] cpu: WARNING: finished prematurely after just 13.90 secs
+stress-ng: warn:  [18706] cpu: WARNING: finished prematurely after just 58.14 secs
+stress-ng: warn:  [18709] cpu: WARNING: finished prematurely after just 58.08 secs
+stress-ng: warn:  [18704] cpu: WARNING: finished prematurely after just 58.21 secs
+stress-ng: warn:  [18786] cpu: WARNING: finished prematurely after just 22.28 secs
+stress-ng: warn:  [18800] cpu: WARNING: finished prematurely after just 15.11 secs
+stress-ng: warn:  [18724] cpu: WARNING: finished prematurely after just 55.92 secs
+stress-ng: warn:  [18726] cpu: WARNING: finished prematurely after just 55.01 secs
+stress-ng: warn:  [18723] cpu: WARNING: finished prematurely after just 56.06 secs
+stress-ng: warn:  [18703] cpu: WARNING: finished prematurely after just 58.13 secs
+stress-ng: warn:  [18753] cpu: WARNING: finished prematurely after just 42.42 secs
+stress-ng: warn:  [18805] cpu: WARNING: finished prematurely after just 14.21 secs
+stress-ng: warn:  [18700] cpu: WARNING: finished prematurely after just 58.15 secs
+stress-ng: warn:  [18790] cpu: WARNING: finished prematurely after just 19.99 secs
+stress-ng: warn:  [18817] cpu: WARNING: finished prematurely after just 13.98 secs
+stress-ng: warn:  [18734] cpu: WARNING: finished prematurely after just 50.63 secs
+stress-ng: warn:  [18802] cpu: WARNING: finished prematurely after just 14.22 secs
+stress-ng: warn:  [18728] cpu: WARNING: finished prematurely after just 54.26 secs
+stress-ng: warn:  [18750] cpu: WARNING: finished prematurely after just 44.27 secs
+stress-ng: warn:  [18698] cpu: WARNING: finished prematurely after just 58.13 secs
+stress-ng: warn:  [18810] cpu: WARNING: finished prematurely after just 14.04 secs
+stress-ng: warn:  [18718] cpu: WARNING: finished prematurely after just 57.26 secs
+stress-ng: warn:  [18770] cpu: WARNING: finished prematurely after just 32.23 secs
+stress-ng: warn:  [18740] cpu: WARNING: finished prematurely after just 47.75 secs
+stress-ng: warn:  [18731] cpu: WARNING: finished prematurely after just 53.18 secs
+stress-ng: warn:  [18804] cpu: WARNING: finished prematurely after just 14.15 secs
+stress-ng: warn:  [18735] cpu: WARNING: finished prematurely after just 50.26 secs
+stress-ng: warn:  [18741] cpu: WARNING: finished prematurely after just 47.36 secs
+stress-ng: warn:  [18801] cpu: WARNING: finished prematurely after just 15.07 secs
+stress-ng: warn:  [18814] cpu: WARNING: finished prematurely after just 14.09 secs
+stress-ng: warn:  [18733] cpu: WARNING: finished prematurely after just 51.01 secs
+stress-ng: warn:  [18756] cpu: WARNING: finished prematurely after just 39.94 secs
+stress-ng: warn:  [18783] cpu: WARNING: finished prematurely after just 23.22 secs
+stress-ng: warn:  [18727] cpu: WARNING: finished prematurely after just 54.69 secs
+stress-ng: info:  [18694] skipped: 0
+stress-ng: info:  [18694] passed: 96: cpu (96)
+stress-ng: info:  [18694] failed: 0
+stress-ng: info:  [18694] metrics untrustworthy: 0
+stress-ng: info:  [18694] successful run completed in 58.26 secs

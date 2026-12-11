@@ -1,0 +1,889 @@
+[2m2026-11-09T04:19:23.198417Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/main.rs[0m[2m:[0m[2m147:[0m Running scx_p2dq (build ID: 1.1.4 x86_64-unknown-linux-gnu)
+[2m2026-11-09T04:19:23.214899Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::compat[0m[2m:[0m [2mrust/scx_utils/src/compat.rs[0m[2m:[0m[2m564:[0m kernel features: arena_fetch_bitops=no prog_stream_fds=no
+[2m2026-11-09T04:19:23.223700Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/main.rs[0m[2m:[0m[2m179:[0m DSQ[0] slice_ns 500000
+[2m2026-11-09T04:19:23.223739Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/main.rs[0m[2m:[0m[2m179:[0m DSQ[1] slice_ns 2500000
+[2m2026-11-09T04:19:23.223744Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/main.rs[0m[2m:[0m[2m179:[0m DSQ[2] slice_ns 5000000
+[2m2026-11-09T04:19:23.274052Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member cgroup_set_idle not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-09T04:19:23.274081Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_attach not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-09T04:19:23.274085Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_detach not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-09T04:19:23.274089Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_caps_updated not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-09T04:19:23.274093Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_ecaps_updated not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-09T04:19:23.274097Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_cid_sched_updated not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-09T04:19:23.274101Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_child_ecaps_updated not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-09T04:19:23.274105Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member init_cids not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-09T04:19:23.274114Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member cid_shard_size not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-09T04:19:23.274118Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member rescue_bandwidth_ppt not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-09T04:19:23.274121Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member rescue_quantum_us not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-09T04:19:23.274125Z[0m [32m INFO[0m ThreadId(01) [2mscx_utils::libbpf_logger[0m[2m:[0m [2mrust/scx_utils/src/libbpf_logger.rs[0m[2m:[0m[2m11:[0m libbpf: struct_ops p2dq: member sub_cgroup_id not found in kernel, skipping it as it's set to zero
+
+[2m2026-11-09T04:19:23.455187Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq::energy[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/energy.rs[0m[2m:[0m[2m50:[0m Kernel energy model not available, using frequency-based estimates
+[2m2026-11-09T04:19:23.641993Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/main.rs[0m[2m:[0m[2m339:[0m P2DQ scheduler started! Run `scx_p2dq --monitor` for metrics.
+direct/idle/keep 0/0/0
+	dsq same/migrate 3/1
+	enq cpu/llc/intr/mig 0/20/0/8
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 4/3
+	exec balance/same 0/0
+direct/idle/keep 113/5/0
+	dsq same/migrate 177/97
+	enq cpu/llc/intr/mig 0/1045/0/512
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 1/23
+	migrations llc/node 23/0
+	fork balance/same 476/66
+	exec balance/same 1/0
+direct/idle/keep 85/0/0
+	dsq same/migrate 152/88
+	enq cpu/llc/intr/mig 0/1539/0/765
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 1/0
+	fork balance/same 722/75
+	exec balance/same 1/0
+direct/idle/keep 150/0/0
+	dsq same/migrate 236/104
+	enq cpu/llc/intr/mig 0/1265/0/630
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 1/0
+	fork balance/same 587/83
+	exec balance/same 2/0
+direct/idle/keep 56/0/0
+	dsq same/migrate 86/34
+	enq cpu/llc/intr/mig 0/622/0/319
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 300/29
+	exec balance/same 1/0
+direct/idle/keep 106/0/0
+	dsq same/migrate 163/61
+	enq cpu/llc/intr/mig 0/832/0/411
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 369/65
+	exec balance/same 0/0
+direct/idle/keep 110/0/0
+	dsq same/migrate 190/101
+	enq cpu/llc/intr/mig 0/1385/0/700
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 621/113
+	exec balance/same 2/0
+direct/idle/keep 84/0/0
+	dsq same/migrate 153/73
+	enq cpu/llc/intr/mig 0/1237/0/613
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 586/66
+	exec balance/same 0/0
+direct/idle/keep 105/0/0
+	dsq same/migrate 154/81
+	enq cpu/llc/intr/mig 0/1273/0/643
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 579/90
+	exec balance/same 1/0
+direct/idle/keep 94/0/0
+	dsq same/migrate 155/68
+	enq cpu/llc/intr/mig 0/1127/0/579
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 519/78
+	exec balance/same 2/0
+direct/idle/keep 98/0/0
+	dsq same/migrate 184/78
+	enq cpu/llc/intr/mig 0/1454/0/734
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 677/90
+	exec balance/same 0/0
+direct/idle/keep 95/0/0
+	dsq same/migrate 149/62
+	enq cpu/llc/intr/mig 0/1279/0/641
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 571/90
+	exec balance/same 1/0
+direct/idle/keep 80/0/0
+	dsq same/migrate 124/56
+	enq cpu/llc/intr/mig 0/842/0/415
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 385/52
+	exec balance/same 0/1
+direct/idle/keep 84/0/0
+	dsq same/migrate 130/68
+	enq cpu/llc/intr/mig 0/1255/0/629
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 578/78
+	exec balance/same 0/1
+direct/idle/keep 67/0/0
+	dsq same/migrate 141/44
+	enq cpu/llc/intr/mig 0/816/0/401
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 366/46
+	exec balance/same 1/0
+direct/idle/keep 141/0/0
+	dsq same/migrate 245/120
+	enq cpu/llc/intr/mig 0/1233/0/627
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 601/78
+	exec balance/same 1/0
+direct/idle/keep 126/0/0
+	dsq same/migrate 246/95
+	enq cpu/llc/intr/mig 0/959/0/477
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 445/86
+	exec balance/same 1/0
+direct/idle/keep 99/0/0
+	dsq same/migrate 162/93
+	enq cpu/llc/intr/mig 0/1408/0/702
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 666/74
+	exec balance/same 1/1
+direct/idle/keep 72/0/0
+	dsq same/migrate 126/60
+	enq cpu/llc/intr/mig 0/865/0/442
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 401/57
+	exec balance/same 1/0
+direct/idle/keep 89/0/0
+	dsq same/migrate 160/64
+	enq cpu/llc/intr/mig 0/1396/0/694
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 639/92
+	exec balance/same 1/0
+direct/idle/keep 106/0/0
+	dsq same/migrate 160/74
+	enq cpu/llc/intr/mig 0/1479/0/745
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 687/79
+	exec balance/same 0/1
+direct/idle/keep 40/0/0
+	dsq same/migrate 76/18
+	enq cpu/llc/intr/mig 0/246/0/124
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 117/13
+	exec balance/same 1/0
+direct/idle/keep 93/0/0
+	dsq same/migrate 134/77
+	enq cpu/llc/intr/mig 0/984/0/489
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 456/60
+	exec balance/same 0/0
+direct/idle/keep 111/0/0
+	dsq same/migrate 175/97
+	enq cpu/llc/intr/mig 0/1312/0/658
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 602/83
+	exec balance/same 1/0
+direct/idle/keep 133/0/0
+	dsq same/migrate 188/78
+	enq cpu/llc/intr/mig 0/1168/0/585
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 1/0
+	fork balance/same 549/63
+	exec balance/same 2/0
+direct/idle/keep 108/0/0
+	dsq same/migrate 144/87
+	enq cpu/llc/intr/mig 0/1439/0/709
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 644/97
+	exec balance/same 0/1
+direct/idle/keep 76/0/0
+	dsq same/migrate 129/79
+	enq cpu/llc/intr/mig 0/1374/0/687
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 621/92
+	exec balance/same 1/0
+direct/idle/keep 79/0/0
+	dsq same/migrate 148/64
+	enq cpu/llc/intr/mig 0/1222/0/610
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 553/93
+	exec balance/same 1/0
+direct/idle/keep 30/0/0
+	dsq same/migrate 63/18
+	enq cpu/llc/intr/mig 0/304/0/150
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 137/19
+	exec balance/same 0/0
+direct/idle/keep 93/0/0
+	dsq same/migrate 162/72
+	enq cpu/llc/intr/mig 0/1333/0/669
+	wake prev 0/llc/mig 0/0
+	pick2 select/dispatch 0/0
+	migrations llc/node 0/0
+	fork balance/same 610/87
+	exec balance/same 1/0
+
+DEBUG DUMP
+================================================================================
+
+kworker/u33:0[1722] triggered exit kind 1026:
+  runnable task stall (stress-ng-cpu[19475] failed to run for 35.829s)
+
+Backtrace:
+  scx_watchdog_workfn+0x12a/0x1c0
+  worker_thread+0x3d6/0x8c0
+  kthread+0x217/0x250
+  ret_from_fork+0xee/0x1f0
+  ret_from_fork_asm+0x1a/0x30
+
+CPU states
+----------
+
+CPU 0   : nr_run=5 flags=0x1 cpu_rel=0 ops_qseq=27211 pnt_seq=6034
+          curr=kworker/u33:0[1722] class=ext_sched_class
+
+ *R kworker/u33:0[1722] -5ms
+      scx_state/flags=3/0xd dsq_flags=0x0 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=(n/a)
+      dsq_vtime=38201150963 slice=500000 weight=100
+      cpus=ff no_mig=0
+
+    scx_dump_state+0x811/0xd00
+    scx_error_irq_workfn+0x24/0x40
+    irq_work_run+0x63/0xd0
+    __sysvec_irq_work+0x1c/0x70
+    sysvec_irq_work+0x4f/0x80
+    asm_sysvec_irq_work+0x1a/0x20
+    scx_watchdog_workfn+0x15d/0x1c0
+    worker_thread+0x3d6/0x8c0
+    kthread+0x217/0x250
+    ret_from_fork+0xee/0x1f0
+    ret_from_fork_asm+0x1a/0x30
+
+  R stress-ng-cpu[19468] -9ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x40
+      dsq_vtime=1881790280433 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R ksoftirqd/0[15] -5ms
+      scx_state/flags=3/0x9 dsq_flags=0x0 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x8000000000000002
+      dsq_vtime=504656 slice=500000 weight=100
+      cpus=01 no_mig=0
+
+    kthread+0x217/0x250
+    ret_from_fork+0xee/0x1f0
+    ret_from_fork_asm+0x1a/0x30
+
+  R stress-ng-cpu[19461] -5ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x40
+      dsq_vtime=1910622321250 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R kworker/u33:3[206] -5ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000000
+      dsq_vtime=38205378144 slice=500000 weight=100
+      cpus=ff no_mig=0
+
+    kthread+0x217/0x250
+    ret_from_fork+0xee/0x1f0
+    ret_from_fork_asm+0x1a/0x30
+
+CPU 1   : nr_run=2 flags=0x1 cpu_rel=0 ops_qseq=23568 pnt_seq=3297
+          curr=stress-ng-cpu[19457] class=ext_sched_class
+
+ *R stress-ng-cpu[19457] -5ms
+      scx_state/flags=3/0x5 dsq_flags=0x0 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=(n/a)
+      dsq_vtime=1691766348782 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+  R stress-ng-cpu[19466] -2ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x41
+      dsq_vtime=2101652511622 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+CPU 2   : nr_run=2 flags=0x1 cpu_rel=0 ops_qseq=16174 pnt_seq=3374
+          curr=stress-ng-cpu[19456] class=ext_sched_class
+
+ *R stress-ng-cpu[19456] -11ms
+      scx_state/flags=3/0x5 dsq_flags=0x0 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=(n/a)
+      dsq_vtime=1773476627142 slice=0 weight=1
+      cpus=ff no_mig=0
+
+  R stress-ng-cpu[19462] -7ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x42
+      dsq_vtime=1848512330946 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+CPU 3   : nr_run=2 flags=0x1 cpu_rel=0 ops_qseq=190711 pnt_seq=6858
+          curr=stress-ng-cpu[19463] class=ext_sched_class
+
+ *R stress-ng-cpu[19463] -5ms
+      scx_state/flags=3/0x5 dsq_flags=0x0 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=(n/a)
+      dsq_vtime=2108072482741 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+  R stress-ng-cpu[19470] +0ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000003
+      dsq_vtime=1634770355050 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+CPU 4   : nr_run=2 flags=0x9 cpu_rel=0 ops_qseq=381971 pnt_seq=5569
+          curr=stress-ng-cpu[19467] class=ext_sched_class
+
+ *R stress-ng-cpu[19467] -7ms
+      scx_state/flags=3/0x5 dsq_flags=0x0 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=(n/a)
+      dsq_vtime=1759602103038 slice=0 weight=1
+      cpus=ff no_mig=0
+
+  R stress-ng-cpu[19458] -2ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x44
+      dsq_vtime=1875066320795 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+CPU 5   : nr_run=3 flags=0x9 cpu_rel=0 ops_qseq=363202 pnt_seq=5567
+          curr=stress-ng-cpu[19465] class=ext_sched_class
+
+ *R stress-ng-cpu[19465] -11ms
+      scx_state/flags=3/0x5 dsq_flags=0x0 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=(n/a)
+      dsq_vtime=1562337959207 slice=1 weight=1
+      cpus=ff no_mig=0
+
+  R stress-ng-cpu[19459] -5ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x45
+      dsq_vtime=1562512049263 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R plymouthd[257] +0ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x45
+      dsq_vtime=38279879880 slice=2500000 weight=100
+      cpus=ff no_mig=0
+
+    vmw_bo_cpu_blit+0x404/0x9a0 [vmwgfx]
+    vmw_stdu_bo_populate_update_cpu+0xdf/0x190 [vmwgfx]
+    vmw_du_helper_plane_update+0x49a/0x510 [vmwgfx]
+    vmw_stdu_primary_plane_atomic_update+0x3e4/0x4a0 [vmwgfx]
+    drm_atomic_helper_commit_planes+0x1ff/0x3a0
+    drm_atomic_helper_commit_tail+0x30/0x160
+    vmw_atomic_commit_tail+0x1a/0x80 [vmwgfx]
+    commit_tail+0x95/0x190
+    drm_atomic_helper_commit+0x28b/0x2a0
+    drm_atomic_commit+0xbf/0xf0
+    drm_atomic_helper_dirtyfb+0x265/0x300
+    drm_mode_dirtyfb_ioctl+0x14f/0x1a0
+    drm_ioctl+0x27b/0x560
+    vmw_unlocked_ioctl+0xf6/0x140 [vmwgfx]
+    __x64_sys_ioctl+0x158/0x180
+    do_syscall_64+0x6b/0x210
+    entry_SYSCALL_64_after_hwframe+0x76/0x7e
+
+CPU 6   : nr_run=2 flags=0x1 cpu_rel=0 ops_qseq=23330 pnt_seq=1198
+          curr=stress-ng-cpu[19460] class=ext_sched_class
+
+ *R stress-ng-cpu[19460] -5ms
+      scx_state/flags=3/0x5 dsq_flags=0x0 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=(n/a)
+      dsq_vtime=1793507160313 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+  R stress-ng-cpu[19469] -2ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000006
+      dsq_vtime=1980060857619 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+CPU 7   : nr_run=43 flags=0x1 cpu_rel=0 ops_qseq=17827 pnt_seq=1480
+          curr=stress-ng-cpu[19542] class=ext_sched_class
+
+ *R stress-ng-cpu[19542] +0ms
+      scx_state/flags=3/0x5 dsq_flags=0x0 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=(n/a)
+      dsq_vtime=53258544235 slice=1 weight=1
+      cpus=ff no_mig=0
+
+  R stress-ng-cpu[19475] -35834ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=97379449279 slice=1 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_reschedule_ipi+0x1a/0x20
+
+  R stress-ng-cpu[19482] -32826ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=125229355408 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19477] -30116ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=107489710785 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_reschedule_ipi+0x1a/0x20
+
+  R stress-ng-cpu[19501] -23828ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=129569594716 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19505] -21831ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=97045763444 slice=1 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19508] -19833ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=105617342762 slice=1 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19511] -16835ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=160186269317 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19494] -14835ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=102592040263 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19516] -13832ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=144513201717 slice=1 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_reschedule_ipi+0x1a/0x20
+
+  R stress-ng-cpu[19523] -10830ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=120892077897 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19498] -9834ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=111012027501 slice=1 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19483] -6832ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=167663588605 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19486] -4594ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=93120286935 slice=1 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_reschedule_ipi+0x1a/0x20
+
+  R stress-ng-cpu[19472] -3829ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=98881256379 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19536] -2832ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=139649901831 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_reschedule_ipi+0x1a/0x20
+
+  R stress-ng-cpu[19538] -1833ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=132679682320 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19502] -524ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=87060038152 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19518] -387ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87023885165 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19471] -341ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87306172175 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19533] -332ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87058570330 slice=1 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng[19453] -308ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87334950587 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    __do_trace_sched_process_fork+0x49/0x50
+    kernel_clone+0x289/0x330
+    __x64_sys_clone+0x94/0xc0
+    do_syscall_64+0x6b/0x210
+    entry_SYSCALL_64_after_hwframe+0x76/0x7e
+
+  R stress-ng-cpu[19485] -269ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87101036246 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19493] -259ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87052185845 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19491] -240ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87344922548 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19534] -229ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=87495988763 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19480] -209ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=88072174592 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19524] -196ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=87206851706 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19520] -176ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=87246286912 slice=1 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19478] -170ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87058751767 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19474] -160ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87268772755 slice=1 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19504] -147ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87364406221 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19513] -130ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87496205149 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19541] -127ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87030310261 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19488] -118ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87134102096 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19479] -97ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=88536684185 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19496] -92ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87351755248 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19528] -83ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87140949326 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19529] -42ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=88210232745 slice=1 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19521] -33ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87511858731 slice=1 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19509] -23ms
+      scx_state/flags=3/0x1 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x47
+      dsq_vtime=87243768265 slice=1 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19490] -13ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=87587107827 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    local_irq_enable_exit_to_user+0x6/0x10
+    irqentry_exit_to_user_mode+0x49/0xb0
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+  R stress-ng-cpu[19499] -9ms
+      scx_state/flags=3/0x9 dsq_flags=0x1 ops_state/qseq=0/0
+      sticky/holding_cpu=-1/-1 dsq_id=0x1000000000000007
+      dsq_vtime=87263920745 slice=500000 weight=1
+      cpus=ff no_mig=0
+
+    asm_sysvec_apic_timer_interrupt+0x1a/0x20
+
+Event counters
+--------------
+              SCX_EV_SELECT_CPU_FALLBACK:               20
+       SCX_EV_DISPATCH_LOCAL_DSQ_OFFLINE:                0
+               SCX_EV_DISPATCH_KEEP_LAST:               77
+                 SCX_EV_ENQ_SKIP_EXITING:               36
+      SCX_EV_ENQ_SKIP_MIGRATION_DISABLED:               20
+                 SCX_EV_REFILL_SLICE_DFL:              130
+                  SCX_EV_BYPASS_DURATION:        108495043
+                  SCX_EV_BYPASS_DISPATCH:                0
+                  SCX_EV_BYPASS_ACTIVATE:                1
+
+================================================================================
+
+[2m2026-11-09T04:20:02.597686Z[0m [32m INFO[0m ThreadId(01) [2mscx_p2dq[0m[2m:[0m [2mscheds/rust/scx_p2dq/src/main.rs[0m[2m:[0m[2m347:[0m Unregister scx_p2dq scheduler
+[2m2026-11-09T04:20:18.316514Z[0m [33m WARN[0m ThreadId(03) [2mscx_utils::misc[0m[2m:[0m [2m/home/cxh/Documents/scx_research-layered-vm/drain_protocol_case_study/layered/.vm-run/scx-v1.1.4/rust/scx_utils/src/misc.rs[0m[2m:[0m[2m51:[0m Error handling stats_server result: Invalid argument (os error 22)
+Error: EXIT: runnable task stall (stress-ng-cpu[19475] failed to run for 35.829s)

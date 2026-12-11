@@ -1,0 +1,20 @@
+stress-ng: info:  [18448] setting to a 1 min run per stressor
+stress-ng: info:  [18448] dispatching hogs: 96 cpu
+stress-ng: info:  [18448] stopping 96 stressors
+stress-ng: warn:  [18493] cpu: WARNING: finished prematurely after just 27.40 secs
+stress-ng: warn:  [18549] cpu: WARNING: finished prematurely after just 27.24 secs
+stress-ng: warn:  [18497] cpu: WARNING: finished prematurely after just 27.26 secs
+stress-ng: warn:  [18551] cpu: WARNING: finished prematurely after just 27.23 secs
+stress-ng: warn:  [18502] cpu: WARNING: finished prematurely after just 27.24 secs
+stress-ng: warn:  [18482] cpu: WARNING: finished prematurely after just 27.45 secs
+stress-ng: warn:  [18541] cpu: WARNING: finished prematurely after just 27.27 secs
+stress-ng: warn:  [18520] cpu: WARNING: finished prematurely after just 27.28 secs
+stress-ng: warn:  [18526] cpu: WARNING: finished prematurely after just 27.26 secs
+stress-ng: warn:  [18572] cpu: WARNING: finished prematurely after just 25.72 secs
+stress-ng: warn:  [18560] cpu: WARNING: finished prematurely after just 27.25 secs
+stress-ng: warn:  [18568] cpu: WARNING: finished prematurely after just 27.24 secs
+stress-ng: info:  [18448] skipped: 0
+stress-ng: info:  [18448] passed: 96: cpu (96)
+stress-ng: info:  [18448] failed: 0
+stress-ng: info:  [18448] metrics untrustworthy: 0
+stress-ng: info:  [18448] successful run completed in 27.87 secs

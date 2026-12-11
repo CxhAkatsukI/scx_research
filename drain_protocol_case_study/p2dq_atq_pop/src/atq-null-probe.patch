@@ -1,0 +1,13 @@
+diff --git a/scheds/rust/scx_p2dq/src/bpf/main.bpf.c b/scheds/rust/scx_p2dq/src/bpf/main.bpf.c
+--- a/scheds/rust/scx_p2dq/src/bpf/main.bpf.c
++++ b/scheds/rust/scx_p2dq/src/bpf/main.bpf.c
+@@ -2711,6 +2711,9 @@ static bool consume_llc(struct llc_ctx *llcx)
+ 	} else if (p2dq_config.atq_enabled &&
+ 	    scx_atq_nr_queued(llcx->mig_atq) > 0) {
+ 		taskc = (task_ctx *)scx_atq_pop(llcx->mig_atq, false);
++		if (unlikely(!taskc))
++			bpf_printk("ATQ_NULL_AFTER_NONEMPTY cpu=%d llc=%u",
++				   cpu, llcx->id);
+ 		p = bpf_task_from_pid((s32)taskc->pid);
+ 		if (!p) {
+ 			trace("ATQ failed to get pid %llu", taskc->pid);

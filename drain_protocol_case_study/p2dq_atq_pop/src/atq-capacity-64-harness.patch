@@ -1,0 +1,8 @@
+diff --git a/scheds/rust/scx_p2dq/src/bpf/main.bpf.c b/scheds/rust/scx_p2dq/src/bpf/main.bpf.c
+--- a/scheds/rust/scx_p2dq/src/bpf/main.bpf.c
++++ b/scheds/rust/scx_p2dq/src/bpf/main.bpf.c
+@@ -639,2 +639,2 @@ static int llc_create_atqs(struct llc_ctx *llcx)
+-		llcx->mig_atq = (scx_atq_t *)scx_atq_create_size(false,
+-								 topo_config.nr_cpus);
++		llcx->mig_atq = (scx_atq_t *)scx_atq_create_size(false,
++								 64);
